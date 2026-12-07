@@ -1,85 +1,37 @@
-ACTUALIZACIÓN 30/11/2026 16:34
-16 Toneladas: 54 eventos actualizados (antes 51)
-Loco Club: 57 eventos actualizados (antes 45)
-Rock City: 14 eventos actualizados (antes 14)
-Palau de la Música: 114 eventos actualizados (antes 103)
-Peter Rock Club: 6 eventos actualizados (antes 5)
-La Rambleta: 68 eventos actualizados (antes 56)
-leer_talia: ERROR, se conservan los datos anteriores
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
-    self._validate_conn(conn)
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
-    conn.connect()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
-    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
-    response = self._make_request(
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
-    raise new_e
-urllib3.exceptions.SSLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-           ^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
-    retries = retries.increment(
-              ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
-    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.teatretalia.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/valencia-tu-plan-datos/valencia-tu-plan-datos/scripts/actualizar_eventos.py", line 320, in main
-    sala, nuevos = lector()
-                   ^^^^^^^^
-  File "/home/runner/work/valencia-tu-plan-datos/valencia-tu-plan-datos/scripts/lectores2.py", line 245, in leer_talia
-    pagina = descargar("https://www.teatretalia.es/")
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/valencia-tu-plan-datos/valencia-tu-plan-datos/scripts/comun.py", line 40, in descargar
-    r = requests.get(url, headers=CABECERAS, timeout=30)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-requests.exceptions.SSLError: HTTPSConnectionPool(host='www.teatretalia.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
-
-Palau de les Arts: lectura sospechosa (12 frente a 35 anteriores), se conservan los anteriores
-Palau Alameda: 8 eventos actualizados (antes 6)
+ACTUALIZACIÓN 07/12/2026 16:39
+16 Toneladas: 54 eventos actualizados (antes 49)
+Loco Club: 61 eventos actualizados (antes 53)
+Rock City: 12 eventos actualizados (antes 12)
+Palau de la Música: 109 eventos actualizados (antes 108)
+Peter Rock Club: 9 eventos actualizados (antes 5)
+La Rambleta: 72 eventos actualizados (antes 65)
+Teatre Talia: 39 eventos actualizados (antes 32)
+Palau de les Arts: lectura sospechosa (13 frente a 34 anteriores), se conservan los anteriores
+Palau Alameda: 7 eventos actualizados (antes 7)
 Teatre Principal (Martín i Soler): solo 3 eventos leídos, se conservan los 3 anteriores
-Teatre Rialto: 5 eventos actualizados (antes 5)
-Radio City: 14 eventos actualizados (antes 9)
-Sala Jerusalem: 25 eventos actualizados (antes 24)
-Roig Arena: 6 eventos actualizados (antes 1)
+Teatre Rialto: solo 4 eventos leídos, se conservan los 4 anteriores
+Radio City: 12 eventos actualizados (antes 11)
+Sala Jerusalem: 24 eventos actualizados (antes 24)
+Roig Arena: 6 eventos actualizados (antes 4)
 Teatre Micalet: solo 0 eventos leídos, se conservan los 0 anteriores
-La Mutant: 12 eventos actualizados (antes 14)
-Sala Moon: 24 eventos actualizados (antes 24)
-Fundación Bancaja: 9 eventos actualizados (antes 9)
+La Mutant: 8 eventos actualizados (antes 7)
+Sala Moon: 23 eventos actualizados (antes 23)
+Fundación Bancaja: 9 eventos actualizados (antes 8)
 Eventos manuales incluidos: 2
-Eventos reclasificados como podcast: 0
+Eventos reclasificados como podcast: 1
 Vigilancia Festival de les Arts: sin novedades (no menciona 2027)
 Vigilancia BIGSOUND Valencia: POSIBLE NOVEDAD, la web menciona 2027: « BIGSOUND 2027 – Festival Música Urbana – Uno de los mayores festivales de música urbana de Es»
 Vigilancia Love to Rock: sin novedades (no menciona 2027)
 Vigilancia Deleste Festival: sin novedades (no menciona 2027)
 Vigilancia Festival de Jazz de València (IVC): sin novedades (no menciona 2027)
-16 Toneladas: campos de cada evento = ['Artists', 'Category', 'categoryId', 'date', 'doorsTime', 'id', 'imageUrl', 'isPublished', 'isStarred', 'poster', 'priceAdvance', 'priceDoor', 'showTime', 'slug', 'status', 'ticketUrl', 'title']; descartados por agotados: 14
-Palau de la Música: tarjetas=118, pasadas=0, excluidas=3, venta_oculta=15, sin_enlace=1, repetidas=0
-Sala Jerusalem: tarjetas encontradas=28, eventos futuros=25
-Roig Arena: https://www.roigarena.com/es/eventos/ leída (126619 caracteres)
-Roig Arena: https://www.roigarena.com/ leída (225748 caracteres)
+16 Toneladas: campos de cada evento = ['Artists', 'Category', 'categoryId', 'date', 'doorsTime', 'id', 'imageUrl', 'isPublished', 'isStarred', 'poster', 'priceAdvance', 'priceDoor', 'showTime', 'slug', 'status', 'ticketUrl', 'title']; descartados por agotados: 4
+Palau de la Música: tarjetas=112, pasadas=0, excluidas=3, venta_oculta=14, sin_enlace=0, repetidas=0
+Sala Jerusalem: tarjetas encontradas=28, eventos futuros=24
+Roig Arena: https://www.roigarena.com/es/eventos/ leída (126770 caracteres)
+Roig Arena: https://www.roigarena.com/ leída (206963 caracteres)
 Roig Arena: tarjetas=16, deporte=4, sin_fecha=0, pasadas=0, repetidas=6
-Roig Arena eventos: De Pata Negra a Raimundo Ama 05/12; Niña Pastori 06/12; Nuevas Mutaciones Tour 2026  07/12; Jay Wheeler 08/12; Gira 25 aniversario ¿Qué pid 10/12; Love Of Lesbian 11/12
+Roig Arena eventos: Nuevas Mutaciones Tour 2026  07/12; Jay Wheeler 08/12; Gira 25 aniversario ¿Qué pid 10/12; Love Of Lesbian 11/12; Una mudanza tour - Hens 11/12; Pop Rock Tour - Melendi 12/12
 Teatre Micalet: recibidos=0, otra_ciudad=0, sin_fecha_o_enlace=0, pasados=0, taller=0; claves de la respuesta=['events', 'rest_url', 'total', 'total_pages']; total=0; primer evento=null
-Sala Moon: tarjetas encontradas=31, eventos futuros=24
+Sala Moon: tarjetas encontradas=31, eventos futuros=23
 Fundación Bancaja: tarjetas=27, talleres_y_similares=9
-Total en eventos.json: 498
+Total en eventos.json: 497
